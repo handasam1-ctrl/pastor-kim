@@ -6,7 +6,7 @@
 <title>김일수 — 해와 달이 머무는 땅 고창</title>
 
 <!-- PWA 필수 설정 -->
-<link rel="manifest" href="/manifest.json">
+<link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#3a2e1e">
 <meta name="mobile-web-app-capable" content="yes">
 
@@ -14,12 +14,14 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="김일수 목사">
-<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 
 <!-- SNS 공유 미리보기 -->
 <meta property="og:title" content="김일수 — 해와 달이 머무는 땅 고창">
 <meta property="og:description" content="공유지적 인류주의 · 예전교회 담임목사 · 시민활동가 · 작가">
-<meta property="og:image" content="/icon-512.png">
+<meta property="og:image" content="https://handasam1-ctrl.github.io/pastor-kim/logo-share.png">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,7 +81,13 @@
     color: var(--earth);
     letter-spacing: 0.05em;
     text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    white-space: nowrap;
   }
+
+  .nav-logo img { display: block; flex: none; }
 
   .nav-links {
     display: flex;
@@ -679,7 +687,7 @@
 
 <!-- 내비게이션 -->
 <nav>
-  <a href="#" class="nav-logo">김일수 金一洙</a>
+  <a href="#" class="nav-logo"><img src="logo.svg" width="31" height="30" alt="열린문장">김일수 金一洙</a>
   <ul class="nav-links">
     <li><a href="#about">소개</a></li>
     <li><a href="#ministry">사역과 활동</a></li>
